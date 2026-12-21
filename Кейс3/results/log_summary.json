@@ -1,0 +1,534 @@
+{
+  "archives": 926,
+  "users": 787,
+  "sessions": 59726,
+  "lines_total": 70702242,
+  "by_level": {
+    "Info": 39597564,
+    "Debug": 22772435,
+    "Error": 8323738,
+    "Warning": 8505
+  },
+  "error_events": 8323738,
+  "warning_events": 8505,
+  "users_with_errors": 677,
+  "first_ts": "2025/09/17 17:14:11",
+  "last_ts": "2026/09/28 09:24:58",
+  "access_log_bytes": 27698022822,
+  "classes": [
+    {
+      "class": "doh",
+      "events": 7782707,
+      "share": 0.935001438055835,
+      "users": 619
+    },
+    {
+      "class": "dns_pending",
+      "events": 290035,
+      "share": 0.034844321145139356,
+      "users": 392
+    },
+    {
+      "class": "tls",
+      "events": 149608,
+      "share": 0.01797365558598793,
+      "users": 9
+    },
+    {
+      "class": "proxy_refused",
+      "events": 96329,
+      "share": 0.011572805391039458,
+      "users": 611
+    },
+    {
+      "class": "other",
+      "events": 4134,
+      "share": 0.0004966518648232321,
+      "users": 70
+    },
+    {
+      "class": "proxy_reset",
+      "events": 925,
+      "share": 0.00011112795717500959,
+      "users": 73
+    }
+  ],
+  "doh_hosts": [
+    {
+      "host": "z-m-gateway.facebook.com",
+      "events": 359722
+    },
+    {
+      "host": "play.googleapis.com",
+      "events": 293424
+    },
+    {
+      "host": "g.whatsapp.net",
+      "events": 276449
+    },
+    {
+      "host": "test-gateway.instagram.com",
+      "events": 259008
+    },
+    {
+      "host": "g-fallback.whatsapp.net",
+      "events": 238002
+    },
+    {
+      "host": "mtalk.google.com",
+      "events": 192478
+    },
+    {
+      "host": "youtubei.googleapis.com",
+      "events": 176495
+    },
+    {
+      "host": "android.googleapis.com",
+      "events": 150014
+    },
+    {
+      "host": "graph.facebook.com",
+      "events": 135726
+    },
+    {
+      "host": "api.whatsapp.net",
+      "events": 128812
+    }
+  ],
+  "doh_providers": [
+    {
+      "provider": "dns.google",
+      "events": 2742565
+    },
+    {
+      "provider": "dns.quad9.net",
+      "events": 2420950
+    },
+    {
+      "provider": "cloudflare-dns.com",
+      "events": 2408790
+    },
+    {
+      "provider": "dns.adguard-dns.com",
+      "events": 205992
+    },
+    {
+      "provider": "cloudflare-2026",
+      "events": 1
+    }
+  ],
+  "doh_kinds": [
+    {
+      "kind": "closed_pipe",
+      "events": 4082859
+    },
+    {
+      "kind": "deadline_exceeded",
+      "events": 3273571
+    },
+    {
+      "kind": "eof",
+      "events": 328821
+    },
+    {
+      "kind": "canceled",
+      "events": 85913
+    },
+    {
+      "kind": "conn_lost",
+      "events": 8045
+    },
+    {
+      "kind": "unexpected_eof",
+      "events": 2969
+    },
+    {
+      "kind": "other",
+      "events": 529
+    }
+  ],
+  "top_templates": [
+    {
+      "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> io: read/write on closed pipe",
+      "events": 4082460
+    },
+    {
+      "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> context deadline exceeded",
+      "events": 3271681
+    },
+    {
+      "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> EOF",
+      "events": 328094
+    },
+    {
+      "template": "app/dns: UDP:<ip> cannot find the pending request",
+      "events": 290035
+    },
+    {
+      "template": "proxy/tun: connection was refused",
+      "events": 96329
+    },
+    {
+      "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> context canceled",
+      "events": 82518
+    },
+    {
+      "template": "transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)",
+      "events": 9100
+    },
+    {
+      "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> http2: client connection lost",
+      "events": 8044
+    },
+    {
+      "template": "app/dns: failed to retrieve response for <host>. > context canceled",
+      "events": 3391
+    },
+    {
+      "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> unexpected EOF",
+      "events": 2953
+    }
+  ],
+  "class_templates": {
+    "proxy_refused": [
+      {
+        "template": "proxy/tun: connection was refused",
+        "events": 96329
+      }
+    ],
+    "dns_pending": [
+      {
+        "template": "app/dns: UDP:<ip> cannot find the pending request",
+        "events": 290035
+      }
+    ],
+    "proxy_reset": [
+      {
+        "template": "proxy/tun: connection reset by peer",
+        "events": 925
+      }
+    ],
+    "doh": [
+      {
+        "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> io: read/write on closed pipe",
+        "events": 4082460
+      },
+      {
+        "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> context deadline exceeded",
+        "events": 3271681
+      },
+      {
+        "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> EOF",
+        "events": 328094
+      },
+      {
+        "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> context canceled",
+        "events": 82518
+      },
+      {
+        "template": "app/dns: failed to retrieve response for <host>. > Post \"<url> http2: client connection lost",
+        "events": 8044
+      }
+    ],
+    "other": [
+      {
+        "template": "proxy/tun: operation timed out",
+        "events": 2033
+      },
+      {
+        "template": "app/dns: failed to pack dns query > packing Question: Name: zero length segment",
+        "events": 944
+      },
+      {
+        "template": "app/dns: UDP:<ip> fail to parse responded DNS udp > app/dns: failed to skip questions in DNS response > skipping Questi",
+        "events": 584
+      },
+      {
+        "template": "app/dns: UDP:<ip> fail to parse responded DNS udp",
+        "events": 469
+      },
+      {
+        "template": "proxy/tun: operation aborted",
+        "events": 84
+      }
+    ],
+    "tls": [
+      {
+        "template": "transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)",
+        "events": 9100
+      },
+      {
+        "template": "[1466179138] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)",
+        "events": 15
+      },
+      {
+        "template": "[392764738] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)",
+        "events": 15
+      },
+      {
+        "template": "[1206169775] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)",
+        "events": 9
+      },
+      {
+        "template": "[55600467] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection)",
+        "events": 9
+      }
+    ]
+  },
+  "by_day": {
+    "days": 375,
+    "top": [
+      {
+        "date": "2026-09-18",
+        "errors": 615000
+      },
+      {
+        "date": "2026-09-10",
+        "errors": 525688
+      },
+      {
+        "date": "2026-09-21",
+        "errors": 495883
+      },
+      {
+        "date": "2026-09-16",
+        "errors": 489662
+      },
+      {
+        "date": "2026-09-17",
+        "errors": 485689
+      },
+      {
+        "date": "2026-09-14",
+        "errors": 467747
+      },
+      {
+        "date": "2026-09-19",
+        "errors": 434573
+      },
+      {
+        "date": "2026-09-12",
+        "errors": 366960
+      },
+      {
+        "date": "2026-09-22",
+        "errors": 363553
+      },
+      {
+        "date": "2026-09-23",
+        "errors": 359425
+      }
+    ],
+    "wave": {
+      "from": "2026-09-05",
+      "to": "2026-09-27",
+      "errors": 7612963,
+      "share": 0.9146086770150622
+    },
+    "days_above_10k": 32
+  },
+  "by_os": [
+    {
+      "os": "android",
+      "users": 730,
+      "errors": 7845116,
+      "with_errors": 629,
+      "errors_per_user": 10746.7
+    },
+    {
+      "os": "ios",
+      "users": 5,
+      "errors": 179065,
+      "with_errors": 5,
+      "errors_per_user": 35813.0
+    },
+    {
+      "os": "unknown",
+      "users": 13,
+      "errors": 174439,
+      "with_errors": 12,
+      "errors_per_user": 13418.4
+    },
+    {
+      "os": "macOs",
+      "users": 11,
+      "errors": 112991,
+      "with_errors": 10,
+      "errors_per_user": 10271.9
+    },
+    {
+      "os": "windows",
+      "users": 18,
+      "errors": 7729,
+      "with_errors": 12,
+      "errors_per_user": 429.4
+    },
+    {
+      "os": "androidTv",
+      "users": 10,
+      "errors": 4398,
+      "with_errors": 9,
+      "errors_per_user": 439.8
+    }
+  ],
+  "by_version": [
+    {
+      "os": "android",
+      "app_version": "2026.9.9",
+      "users": 360,
+      "errors": 2534637,
+      "lines": 10404345,
+      "errors_per_user": 7040.7
+    },
+    {
+      "os": "android",
+      "app_version": "2026.8.19",
+      "users": 95,
+      "errors": 1991771,
+      "lines": 6068985,
+      "errors_per_user": 20966.0
+    },
+    {
+      "os": "android",
+      "app_version": "2026.7.16",
+      "users": 145,
+      "errors": 1790273,
+      "lines": 19331723,
+      "errors_per_user": 12346.7
+    },
+    {
+      "os": "android",
+      "app_version": "2026.7.7",
+      "users": 55,
+      "errors": 494904,
+      "lines": 27843132,
+      "errors_per_user": 8998.3
+    },
+    {
+      "os": "android",
+      "app_version": "2026.5.14",
+      "users": 22,
+      "errors": 191305,
+      "lines": 3090443,
+      "errors_per_user": 8695.7
+    },
+    {
+      "os": "",
+      "app_version": "",
+      "users": 13,
+      "errors": 174439,
+      "lines": 181977,
+      "errors_per_user": 13418.4
+    },
+    {
+      "os": "android",
+      "app_version": "2026.6.11",
+      "users": 14,
+      "errors": 133738,
+      "lines": 205198,
+      "errors_per_user": 9552.7
+    },
+    {
+      "os": "android",
+      "app_version": "2026.6.5",
+      "users": 11,
+      "errors": 92351,
+      "lines": 92351,
+      "errors_per_user": 8395.5
+    },
+    {
+      "os": "androidTv",
+      "app_version": "2026.9.9",
+      "users": 10,
+      "errors": 4398,
+      "lines": 52097,
+      "errors_per_user": 439.8
+    },
+    {
+      "os": "windows",
+      "app_version": "2026.9.9",
+      "users": 10,
+      "errors": 1036,
+      "lines": 2532,
+      "errors_per_user": 103.6
+    }
+  ],
+  "concentration": {
+    "users": 787,
+    "zero_users": 110,
+    "median_pos": 2175,
+    "p90_pos": 27194,
+    "max": 273335,
+    "top1pct_share": 0.2182320010552951
+  },
+  "bursts": {
+    "threshold_errors_per_minute": 100,
+    "heavy_events": 3944480,
+    "share": 0.4738832481272236,
+    "heavy_minutes": 19591,
+    "median_user_max_per_min": 199
+  },
+  "sequence": {
+    "window_seconds": 300,
+    "doh_events": 7782707,
+    "after_refused": 814100,
+    "share": 0.10460370665373886
+  },
+  "access_sample": {
+    "archives": 84,
+    "archives_total": 926,
+    "lines": 12635155,
+    "routes": [
+      {
+        "route": "tun-in -> proxy",
+        "events": 4183699,
+        "share": 0.3707784470408484
+      },
+      {
+        "route": "tun-in -> dnsOut",
+        "events": 3510903,
+        "share": 0.3111522033614406
+      },
+      {
+        "route": "tun-in -> direct",
+        "events": 970855,
+        "share": 0.08604158884323247
+      },
+      {
+        "route": "dnsQuery -> proxy",
+        "events": 462516,
+        "share": 0.04099027301236179
+      },
+      {
+        "route": "tun-in -> block",
+        "events": 452672,
+        "share": 0.04011785292844321
+      },
+      {
+        "route": "socks -> block",
+        "events": 388560,
+        "share": 0.0344359556894968
+      },
+      {
+        "route": "dns-in -> dnsOut",
+        "events": 330847,
+        "share": 0.02932116695491802
+      },
+      {
+        "route": "dnsQuery -> dnsOut",
+        "events": 235610,
+        "share": 0.02088083055384584
+      },
+      {
+        "route": "socks -> direct",
+        "events": 191434,
+        "share": 0.016965752371482214
+      },
+      {
+        "route": "dns-in -> proxy",
+        "events": 127895,
+        "share": 0.011334637000484333
+      }
+    ]
+  }
+}

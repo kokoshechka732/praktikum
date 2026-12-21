@@ -1,0 +1,233 @@
+{
+  "totals": {
+    "orders": 17579,
+    "no_tx": 3338,
+    "no_tx_share": {
+      "k": 3338,
+      "n": 17579,
+      "share": 0.18988565902497298,
+      "lo": 0.18415575584511928,
+      "hi": 0.19575106834282524
+    },
+    "no_tx_pending": 3313,
+    "no_tx_paid": 25,
+    "pending": 3477,
+    "pending_with_tx": 164,
+    "paid": 8596,
+    "no_tx_pending_amount": 922653.4,
+    "no_tx_pending_avg": 278.5
+  },
+  "by_month": [
+    {
+      "month": "2025-07",
+      "orders": 1,
+      "no_tx": 1.0,
+      "no_tx_pending": null,
+      "paid": 1.0,
+      "failed": 0.0,
+      "pending": 0.0,
+      "no_tx_share": {
+        "k": 1,
+        "n": 1,
+        "share": 1.0,
+        "lo": 0.20654931437723745,
+        "hi": 1.0
+      }
+    },
+    {
+      "month": "2025-09",
+      "orders": 2,
+      "no_tx": 0.0,
+      "no_tx_pending": null,
+      "paid": 1.0,
+      "failed": 1.0,
+      "pending": 0.0,
+      "no_tx_share": {
+        "k": 0,
+        "n": 2,
+        "share": 0.0,
+        "lo": 0.0,
+        "hi": 0.6576197724933469
+      }
+    },
+    {
+      "month": "2025-12",
+      "orders": 5,
+      "no_tx": 0.0,
+      "no_tx_pending": null,
+      "paid": 5.0,
+      "failed": 0.0,
+      "pending": 0.0,
+      "no_tx_share": {
+        "k": 0,
+        "n": 5,
+        "share": 0.0,
+        "lo": 0.0,
+        "hi": 0.43448246478317476
+      }
+    },
+    {
+      "month": "2026-03",
+      "orders": 3394,
+      "no_tx": 11.0,
+      "no_tx_pending": 6.0,
+      "paid": 2014.0,
+      "failed": 1350.0,
+      "pending": 30.0,
+      "no_tx_share": {
+        "k": 11,
+        "n": 3394,
+        "share": 0.003241013553329405,
+        "lo": 0.0018107221475087095,
+        "hi": 0.005794535229527078
+      }
+    },
+    {
+      "month": "2026-04",
+      "orders": 3848,
+      "no_tx": 37.0,
+      "no_tx_pending": 26.0,
+      "paid": 2330.0,
+      "failed": 1477.0,
+      "pending": 41.0,
+      "no_tx_share": {
+        "k": 37,
+        "n": 3848,
+        "share": 0.009615384615384616,
+        "lo": 0.006984120117120428,
+        "hi": 0.013224774681090349
+      }
+    },
+    {
+      "month": "2026-05",
+      "orders": 5815,
+      "no_tx": 985.0,
+      "no_tx_pending": 979.0,
+      "paid": 2786.0,
+      "failed": 1974.0,
+      "pending": 1055.0,
+      "no_tx_share": {
+        "k": 985,
+        "n": 5815,
+        "share": 0.16938950988822013,
+        "lo": 0.15996763563452435,
+        "hi": 0.179247906288959
+      }
+    },
+    {
+      "month": "2026-06",
+      "orders": 4506,
+      "no_tx": 2304.0,
+      "no_tx_pending": 2302.0,
+      "paid": 1454.0,
+      "failed": 701.0,
+      "pending": 2351.0,
+      "no_tx_share": {
+        "k": 2304,
+        "n": 4506,
+        "share": 0.511318242343542,
+        "lo": 0.496719576952682,
+        "hi": 0.5258976260978823
+      }
+    },
+    {
+      "month": "2026-08",
+      "orders": 8,
+      "no_tx": 0.0,
+      "no_tx_pending": null,
+      "paid": 5.0,
+      "failed": 3.0,
+      "pending": 0.0,
+      "no_tx_share": {
+        "k": 0,
+        "n": 8,
+        "share": 0.0,
+        "lo": 0.0,
+        "hi": 0.32440756488388023
+      }
+    }
+  ],
+  "by_product": [
+    {
+      "product_id": 5,
+      "orders": 2942,
+      "trials": 9,
+      "amount": 730587.0
+    },
+    {
+      "product_id": 2,
+      "orders": 302,
+      "trials": 0,
+      "amount": 174939.4
+    },
+    {
+      "product_id": 3,
+      "orders": 65,
+      "trials": 0,
+      "amount": 12331.0
+    },
+    {
+      "product_id": 4,
+      "orders": 4,
+      "trials": 0,
+      "amount": 4796.0
+    }
+  ],
+  "lifetime": {
+    "n": 3313,
+    "avg_seconds": 0.0,
+    "median_seconds": 0.0,
+    "within_minute": {
+      "k": 3313,
+      "n": 3313,
+      "share": 1.0,
+      "lo": 0.9988418322466156,
+      "hi": 0.9999999999999999
+    }
+  },
+  "paid_no_tx": {
+    "n": 25,
+    "no_period": 24
+  },
+  "pre_payment": {
+    "true": 1632,
+    "false": 1681,
+    "true_share": {
+      "k": 1632,
+      "n": 3313,
+      "share": 0.4926048898279505,
+      "lo": 0.475599381777288,
+      "hi": 0.5096275274348808
+    },
+    "trial": 9
+  },
+  "users": {
+    "with_orphans": 2972,
+    "with_paid": 2054,
+    "with_paid_share": {
+      "k": 2054,
+      "n": 2972,
+      "share": 0.6911170928667564,
+      "lo": 0.674268249617526,
+      "hi": 0.7074725170596711
+    },
+    "paid_before": 1849,
+    "paid_after": 538
+  },
+  "baseline_monthly": {
+    "n": 9188,
+    "paid": 5433,
+    "paid_share": {
+      "k": 5433,
+      "n": 9188,
+      "share": 0.5913147583804963,
+      "lo": 0.5812268799001549,
+      "hi": 0.6013263122450115
+    }
+  },
+  "potential": {
+    "if_monthly_conversion": 545579.0,
+    "conversion_used": 0.5913147583804963,
+    "amount_at_risk": 922653.4
+  }
+}

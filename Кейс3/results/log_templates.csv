@@ -1,0 +1,201 @@
+template,events
+"app/dns: failed to retrieve response for <host>. > Post ""<url> io: read/write on closed pipe",4082460
+"app/dns: failed to retrieve response for <host>. > Post ""<url> context deadline exceeded",3271681
+"app/dns: failed to retrieve response for <host>. > Post ""<url> EOF",328094
+app/dns: UDP:<ip> cannot find the pending request,290035
+proxy/tun: connection was refused,96329
+"app/dns: failed to retrieve response for <host>. > Post ""<url> context canceled",82518
+transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9100
+"app/dns: failed to retrieve response for <host>. > Post ""<url> http2: client connection lost",8044
+app/dns: failed to retrieve response for <host>. > context canceled,3391
+"app/dns: failed to retrieve response for <host>. > Post ""<url> unexpected EOF",2953
+proxy/tun: operation timed out,2033
+app/dns: failed to retrieve response for <host>. > context deadline exceeded,999
+app/dns: failed to pack dns query > packing Question: Name: zero length segment,944
+proxy/tun: connection reset by peer,925
+app/dns: UDP:<ip> fail to parse responded DNS udp > app/dns: failed to skip questions in DNS response > skipping Questi,584
+"app/dns: failed to retrieve response for <url> > Post ""<url> context deadline exceeded",470
+app/dns: UDP:<ip> fail to parse responded DNS udp,469
+"app/dns: failed to retrieve response for <host>. > Post ""<url> tls: failed to verify certificate: x509: certificate sig",410
+"app/dns: failed to retrieve response for xggd&f|x&gzo. > Post ""<url> context deadline exceeded",366
+"app/dns: failed to retrieve response for <url> > Post ""<url> EOF",364
+"app/dns: failed to retrieve response for xggd&f|x&gzo. > Post ""<url> EOF",312
+"app/dns: failed to retrieve response for <url> > Post ""<url> io: read/write on closed pipe",214
+"app/dns: failed to retrieve response for xggd&f|x&gzo. > Post ""<url> io: read/write on closed pipe",127
+proxy/tun: operation aborted,84
+"app/dns: failed to retrieve response for <host>. > Post ""<url> local error: tls: bad record MAC",66
+"app/dns: failed to retrieve response for <host>. > Post ""<url> http2: client connection force closed via ClientConn.Clo",41
+"app/dns: failed to retrieve response for <host>.org:443. > Post ""<url> EOF",34
+"app/dns: failed to retrieve response for <host>.ru:443. > Post ""<url> context deadline exceeded",24
+"app/dns: failed to retrieve response for <host>.org:443. > Post ""<url> io: read/write on closed pipe",24
+[1466179138] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),15
+[392764738] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),15
+proxy/tun: network is unreachable,14
+"app/dns: failed to retrieve response for internet . > Post ""<url> context deadline exceeded",14
+"app/dns: failed to retrieve response for xggd&f|x&gzo. > Post ""<url> unexpected EOF",12
+"app/dns: failed to retrieve response for <host>.run:443. > Post ""<url> context deadline exceeded",12
+"app/dns: failed to retrieve response for <host>.com:443. > Post ""<url> io: read/write on closed pipe",12
+"app/dns: failed to retrieve response for (null). > Post ""<url> EOF",9
+[1206169775] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9
+[55600467] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9
+[3431540109] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9
+[2217272812] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9
+[829700111] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9
+[132832211] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9
+[2054582451] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9
+[2951935683] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9
+[1531575329] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),9
+[1998379537] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),8
+[1017339084] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),8
+[877988446] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),8
+[1671226011] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),8
+[3585473793] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),8
+[2600112587] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),8
+[2155899424] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[2529955566] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[1215068675] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[1005980027] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[2459939126] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[1675067282] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[3409456104] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[3858537983] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[417646091] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[971699882] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[1428396497] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+[3767859903] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),7
+app/dns: failed to retrieve response for <host>. > io: read/write on closed pipe,6
+[4013986304] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1726110119] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1381528596] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[638616330] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[675898076] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[3760269950] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[2128258156] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[3624951722] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[4227131704] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[391387144] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1298027305] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[3451095140] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[2534840540] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1361021068] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[3669279487] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[3861819747] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[3921437026] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[4130195596] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[2482863255] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+"app/dns: failed to retrieve response for <host>.ru:443. > Post ""<url> EOF",6
+[845723868] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1629710652] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1826075442] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[4195401331] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[3889185965] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[235241583] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[196901380] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[972494003] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[2285690321] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[275407486] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[6148962] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1948961733] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[2439029303] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1148491796] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[236470606] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1262315652] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[3558035308] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),6
+[1913892319] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[918247310] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2665501905] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[832001679] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[366535579] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3390422264] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1082862452] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[666405831] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3338961405] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3310453404] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1249343379] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[946835114] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[4049278396] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2298386474] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3116591141] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1991602043] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3259566452] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2881106547] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1222663810] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1053014806] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3391261199] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2933387249] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1225001965] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[25506675] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3930071386] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1078634692] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[152358465] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[4293982334] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[351324039] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[725751484] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[145855053] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2866366723] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3542501521] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2222978313] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[316736885] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[511425836] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1122295948] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[285306592] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1513505601] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3070847427] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1150067384] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1667141453] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1648044135] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2203944306] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1101415518] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1379729259] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[4127565381] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[58927515] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1399839283] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2493491804] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[90639516] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3940410953] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1902176673] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2938980936] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1842584728] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[160938619] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1807104916] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2959869275] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2451959707] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[720039197] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1497214112] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2212959463] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[155835850] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2059067748] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1850761889] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3720435003] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[62862977] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2149624494] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1342885860] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[44000318] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2090465642] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1961559945] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3306619652] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3333097558] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3061857894] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[762693459] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3531411440] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3137987473] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3042343056] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3800142374] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3439378200] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3037077952] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2368814088] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1164548476] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[994666122] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1917339132] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3425039598] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[200584761] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[152145551] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3462527927] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[4284817471] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3251715869] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2861492568] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[3786340246] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[4293518006] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2094884190] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[2863422699] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5
+[1321642491] transport/internet/reality: REALITY: received real certificate (potential MITM or redirection),5

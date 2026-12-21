@@ -1,0 +1,570 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Basic",
+      "amount": 0.0,
+      "discount_rows": 0,
+      "discounts": null
+    },
+    {
+      "id": 2,
+      "name": "Silver",
+      "amount": 8.99,
+      "discount_rows": 3,
+      "discounts": "6 месяцев -15.0%, 1 год -30.0%, 2 года -60.0%"
+    },
+    {
+      "id": 3,
+      "name": "Gold",
+      "amount": 12.49,
+      "discount_rows": 3,
+      "discounts": "6 месяцев -15.0%, 1 год -30.0%, 2 года -60.0%"
+    },
+    {
+      "id": 4,
+      "name": "Diamond",
+      "amount": 21.99,
+      "discount_rows": 3,
+      "discounts": "6 месяцев -15.0%, 1 год -30.0%, 2 года -60.0%"
+    },
+    {
+      "id": 5,
+      "name": "Lite",
+      "amount": 4.49,
+      "discount_rows": 0,
+      "discounts": null
+    }
+  ],
+  "discounts": [
+    {
+      "product": "Silver",
+      "period": "6 месяцев",
+      "months": 6,
+      "discount_percent": 15.0
+    },
+    {
+      "product": "Silver",
+      "period": "1 год",
+      "months": 12,
+      "discount_percent": 30.0
+    },
+    {
+      "product": "Silver",
+      "period": "2 года",
+      "months": 24,
+      "discount_percent": 60.0
+    },
+    {
+      "product": "Gold",
+      "period": "6 месяцев",
+      "months": 6,
+      "discount_percent": 15.0
+    },
+    {
+      "product": "Gold",
+      "period": "1 год",
+      "months": 12,
+      "discount_percent": 30.0
+    },
+    {
+      "product": "Gold",
+      "period": "2 года",
+      "months": 24,
+      "discount_percent": 60.0
+    },
+    {
+      "product": "Diamond",
+      "period": "6 месяцев",
+      "months": 6,
+      "discount_percent": 15.0
+    },
+    {
+      "product": "Diamond",
+      "period": "1 год",
+      "months": 12,
+      "discount_percent": 30.0
+    },
+    {
+      "product": "Diamond",
+      "period": "2 года",
+      "months": 24,
+      "discount_percent": 60.0
+    }
+  ],
+  "orders_by_period": [
+    {
+      "period_id": 1,
+      "orders": 17312,
+      "paid": 8531,
+      "failed": 5352,
+      "pending": 3429,
+      "avg_amount": 220.7,
+      "sum_amount": 3821501.9,
+      "paid_amount": 1639035.9
+    },
+    {
+      "period_id": 2,
+      "orders": 140,
+      "paid": 32,
+      "failed": 84,
+      "pending": 24,
+      "avg_amount": 2819.9,
+      "sum_amount": 394791.7,
+      "paid_amount": 83731.8
+    },
+    {
+      "period_id": 3,
+      "orders": 102,
+      "paid": 9,
+      "failed": 69,
+      "pending": 24,
+      "avg_amount": 6069.5,
+      "sum_amount": 619084.8,
+      "paid_amount": 46124.4
+    },
+    {
+      "period_id": null,
+      "orders": 25,
+      "paid": 24,
+      "failed": 1,
+      "pending": 0,
+      "avg_amount": 20.0,
+      "sum_amount": 499.0,
+      "paid_amount": 0.0
+    }
+  ],
+  "orders_by_product_period": [
+    {
+      "product_id": 2,
+      "period_id": 1,
+      "orders": 1394,
+      "paid": 629,
+      "avg_amount": 534.0
+    },
+    {
+      "product_id": 2,
+      "period_id": 2,
+      "orders": 106,
+      "paid": 29,
+      "avg_amount": 2863.9
+    },
+    {
+      "product_id": 2,
+      "period_id": 3,
+      "orders": 67,
+      "paid": 6,
+      "avg_amount": 4719.1
+    },
+    {
+      "product_id": 3,
+      "period_id": 1,
+      "orders": 154,
+      "paid": 45,
+      "avg_amount": 760.2
+    },
+    {
+      "product_id": 3,
+      "period_id": 2,
+      "orders": 29,
+      "paid": 3,
+      "avg_amount": 2728.5
+    },
+    {
+      "product_id": 3,
+      "period_id": 3,
+      "orders": 24,
+      "paid": 2,
+      "avg_amount": 5772.7
+    },
+    {
+      "product_id": 4,
+      "period_id": 1,
+      "orders": 25,
+      "paid": 6,
+      "avg_amount": 1425.4
+    },
+    {
+      "product_id": 4,
+      "period_id": 2,
+      "orders": 1,
+      "paid": 0,
+      "avg_amount": 6114.9
+    },
+    {
+      "product_id": 4,
+      "period_id": 3,
+      "orders": 11,
+      "paid": 1,
+      "avg_amount": 14942.1
+    },
+    {
+      "product_id": 5,
+      "period_id": 1,
+      "orders": 15739,
+      "paid": 7851,
+      "avg_amount": 185.8
+    },
+    {
+      "product_id": 5,
+      "period_id": 2,
+      "orders": 4,
+      "paid": 0,
+      "avg_amount": 1494.0
+    }
+  ],
+  "subscribe_periods": [
+    {
+      "product_id": 2,
+      "bucket": "1m",
+      "rows": 5061,
+      "users": 1990
+    },
+    {
+      "product_id": 2,
+      "bucket": "6m",
+      "rows": 207,
+      "users": 193
+    },
+    {
+      "product_id": 2,
+      "bucket": "12m",
+      "rows": 119,
+      "users": 119
+    },
+    {
+      "product_id": 2,
+      "bucket": "24m",
+      "rows": 20,
+      "users": 19
+    },
+    {
+      "product_id": 2,
+      "bucket": "other",
+      "rows": 18,
+      "users": 18
+    },
+    {
+      "product_id": 2,
+      "bucket": "trial",
+      "rows": 11,
+      "users": 8
+    },
+    {
+      "product_id": 3,
+      "bucket": "1m",
+      "rows": 436,
+      "users": 170
+    },
+    {
+      "product_id": 3,
+      "bucket": "6m",
+      "rows": 22,
+      "users": 21
+    },
+    {
+      "product_id": 3,
+      "bucket": "12m",
+      "rows": 14,
+      "users": 13
+    },
+    {
+      "product_id": 3,
+      "bucket": "24m",
+      "rows": 11,
+      "users": 9
+    },
+    {
+      "product_id": 3,
+      "bucket": "other",
+      "rows": 5,
+      "users": 5
+    },
+    {
+      "product_id": 3,
+      "bucket": "trial",
+      "rows": 1,
+      "users": 1
+    },
+    {
+      "product_id": 4,
+      "bucket": "1m",
+      "rows": 59,
+      "users": 27
+    },
+    {
+      "product_id": 4,
+      "bucket": "24m",
+      "rows": 31,
+      "users": 30
+    },
+    {
+      "product_id": 4,
+      "bucket": "12m",
+      "rows": 25,
+      "users": 25
+    },
+    {
+      "product_id": 4,
+      "bucket": "6m",
+      "rows": 4,
+      "users": 4
+    },
+    {
+      "product_id": 4,
+      "bucket": "trial",
+      "rows": 2,
+      "users": 2
+    },
+    {
+      "product_id": 4,
+      "bucket": "other",
+      "rows": 1,
+      "users": 1
+    },
+    {
+      "product_id": 5,
+      "bucket": "1m",
+      "rows": 41508,
+      "users": 17972
+    },
+    {
+      "product_id": 5,
+      "bucket": "trial",
+      "rows": 22284,
+      "users": 22243
+    },
+    {
+      "product_id": 5,
+      "bucket": "other",
+      "rows": 71,
+      "users": 70
+    },
+    {
+      "product_id": 5,
+      "bucket": "6m",
+      "rows": 51,
+      "users": 49
+    },
+    {
+      "product_id": 5,
+      "bucket": "12m",
+      "rows": 5,
+      "users": 5
+    },
+    {
+      "product_id": 5,
+      "bucket": "24m",
+      "rows": 2,
+      "users": 2
+    }
+  ],
+  "subscribe_by_product": [
+    {
+      "product_id": 2,
+      "m1": 5061,
+      "m6": 207,
+      "m12": 119,
+      "m24": 20,
+      "long_paid_periods": 346,
+      "paid_periods": 5407,
+      "long_share": {
+        "k": 346,
+        "n": 5407,
+        "share": 0.06399112261882745,
+        "lo": 0.05777230682265705,
+        "hi": 0.070829032565386
+      }
+    },
+    {
+      "product_id": 3,
+      "m1": 436,
+      "m6": 22,
+      "m12": 14,
+      "m24": 11,
+      "long_paid_periods": 47,
+      "paid_periods": 483,
+      "long_share": {
+        "k": 47,
+        "n": 483,
+        "share": 0.09730848861283643,
+        "lo": 0.07396802264258057,
+        "hi": 0.1270038893587134
+      }
+    },
+    {
+      "product_id": 4,
+      "m1": 59,
+      "m6": 4,
+      "m12": 25,
+      "m24": 31,
+      "long_paid_periods": 60,
+      "paid_periods": 119,
+      "long_share": {
+        "k": 60,
+        "n": 119,
+        "share": 0.5042016806722689,
+        "lo": 0.41565430857678554,
+        "hi": 0.5924862655388284
+      }
+    },
+    {
+      "product_id": 5,
+      "m1": 41508,
+      "m6": 51,
+      "m12": 5,
+      "m24": 2,
+      "long_paid_periods": 58,
+      "paid_periods": 41566,
+      "long_share": {
+        "k": 58,
+        "n": 41566,
+        "share": 0.0013953712168599335,
+        "lo": 0.0010796613344609015,
+        "hi": 0.0018032329613811863
+      }
+    }
+  ],
+  "with_tx": [
+    {
+      "period_id": 1,
+      "orders": 14029,
+      "paid": 8530,
+      "paid_share": {
+        "k": 8530,
+        "n": 14029,
+        "share": 0.6080262313778602,
+        "lo": 0.599919328954057,
+        "hi": 0.6160739899254055
+      }
+    },
+    {
+      "period_id": 2,
+      "orders": 120,
+      "paid": 32,
+      "paid_share": {
+        "k": 32,
+        "n": 120,
+        "share": 0.26666666666666666,
+        "lo": 0.19568455046725244,
+        "hi": 0.352124393861476
+      }
+    },
+    {
+      "period_id": 3,
+      "orders": 91,
+      "paid": 9,
+      "paid_share": {
+        "k": 9,
+        "n": 91,
+        "share": 0.0989010989010989,
+        "lo": 0.052908639819141776,
+        "hi": 0.1773857809150149
+      }
+    }
+  ],
+  "summary": {
+    "orders_total": 17579,
+    "orders_no_period": 25,
+    "lite_orders_share": {
+      "k": 15751,
+      "n": 17579,
+      "share": 0.8960122873883611,
+      "lo": 0.8914131202145695,
+      "hi": 0.9004384148520407
+    },
+    "long_orders": 242,
+    "long_share": {
+      "k": 242,
+      "n": 17579,
+      "share": 0.013766425849024403,
+      "lo": 0.012147102790226552,
+      "hi": 0.015598211296988925
+    },
+    "long_paid": 41,
+    "long_paid_share": {
+      "k": 41,
+      "n": 242,
+      "share": 0.16942148760330578,
+      "lo": 0.12741176188567854,
+      "hi": 0.2217622921265175
+    },
+    "lite_long_orders": 4,
+    "paid_amount": 1768892.1,
+    "long_paid_amount": 129856.2,
+    "paid_amount_long_share": 0.0734110350767014,
+    "paid_1m": {
+      "k": 8531,
+      "n": 17312,
+      "share": 0.49277957486136786,
+      "lo": 0.4853346968694622,
+      "hi": 0.5002276565053634
+    },
+    "paid_6m": {
+      "k": 32,
+      "n": 140,
+      "share": 0.22857142857142856,
+      "lo": 0.16681621731086882,
+      "hi": 0.30482429146109824
+    },
+    "paid_12m": {
+      "k": 9,
+      "n": 102,
+      "share": 0.08823529411764706,
+      "lo": 0.04711555975757313,
+      "hi": 0.1592445855395142
+    },
+    "paid_24m": {
+      "k": 0,
+      "n": 0,
+      "share": null,
+      "lo": null,
+      "hi": null
+    },
+    "paid_1m_with_tx": {
+      "k": 8530,
+      "n": 14029,
+      "share": 0.6080262313778602,
+      "lo": 0.599919328954057,
+      "hi": 0.6160739899254055
+    },
+    "paid_6m_with_tx": {
+      "k": 32,
+      "n": 120,
+      "share": 0.26666666666666666,
+      "lo": 0.19568455046725244,
+      "hi": 0.352124393861476
+    },
+    "paid_12m_with_tx": {
+      "k": 9,
+      "n": 91,
+      "share": 0.0989010989010989,
+      "lo": 0.052908639819141776,
+      "hi": 0.1773857809150149
+    },
+    "orders_6m": 140,
+    "orders_12m": 102,
+    "orders_24m": 0,
+    "sub_monthly": 47064,
+    "sub_long": 511,
+    "sub_long_share": {
+      "k": 511,
+      "n": 47575,
+      "share": 0.010740935365212822,
+      "lo": 0.009853369025318304,
+      "hi": 0.011707506089906096
+    },
+    "subs_24m": 64,
+    "subs_24m_found_in_orders": 0
+  },
+  "tests": {
+    "6m_vs_1m": {
+      "z": -6.23,
+      "p": 4.716315225880815e-10
+    },
+    "12m_vs_1m": {
+      "z": -8.15,
+      "p": 3.671692937963917e-16
+    }
+  }
+}
